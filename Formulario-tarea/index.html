@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulario de tarea</title>
+</head>
+
+<body>
+    <form>
+        <h1>Encuesta Mundialista</h1>
+        <div>
+            <ol>
+                 <label>
+                    Ingrese su nombre
+             
+                <input type="text" required>
+                
+            </label>
+        </div>
+            </ol>
+           
+
+
+        <div>
+           <ol>
+             <label>
+                Ingrese su apellido
+                <input type="text"  required>
+             </label>
+           </ol> 
+        </div>
+        <div>
+            <ol>
+                <label>
+                   Fecha de nacimiento
+                    <input type="date" required>
+                </label>
+            </ol>
+        </div>
+        <div>
+            <ol>
+                <label>
+                  Ingrese su email
+
+                  <input type="email" id="email" placeholder="chiqui_tapia67@gmail.com" required>
+
+                </label>
+            </ol>
+        </div>
+        <div>
+            <span>Pais de origen</span>
+            <ol>
+                <label>    
+                    <input type="checkbox" id="Opcion_correcta" value="Unica_opcion_aceptable" checked> Argentina
+                    <input type="checkbox" id="irrelevante" value="Opcione_incorrecta"> Otros
+                </label>
+            </ol>
+        </div>
+        <div>
+            <span>Como te sentis con respecto al "cooling break", te parece una buena implementacion?</span>
+            <ol>
+                <input type="radio" name="emociones"> "Si, me agrada la idea, los jugadores deberian recibir un momento de descanso por su salud e integridad fisica ademas de por las condicio..."
+
+                <input type="radio"> "No"
+            </ol>   
+        </div>
+        <div>
+            Que crees que podriamos mejorar para la siguiente edicion de la copa mundial de futbol?
+            <ol>
+                <label for="mensaje">
+
+                    <textarea name="mensaje" id="mensaje" rows="10" cols="20"></textarea>
+                </label>
+            </ol>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

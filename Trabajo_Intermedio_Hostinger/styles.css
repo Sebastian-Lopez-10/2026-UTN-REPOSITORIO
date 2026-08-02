@@ -28,8 +28,8 @@ html, body{
 
 .Typography-2{
     font-family: var(--ff-primary), var(--ff-secondary), sans-serif;
-    font-size: 1.6vmin;
-    line-height: 2.4vmin;
+    font-size: 14px;
+    line-height: 20px;
     font-weight: 600;
     color: var(--header-text-color);
 }
@@ -67,19 +67,10 @@ header{
     display: flex;
     flex-direction: row;
     align-items: center;
-    margin: 0 5px;
-    
+    margin: 0 auto;
     width: 100%;
-    height: 8.8vmin;
-    /* justify-content: space-between; */
-    
-
-    
-
-    
-    
-    
-
+    max-width: 2230px;
+    justify-content: space-between;
 
 }
 
@@ -87,11 +78,11 @@ header{
     display: flex;
     align-items: center;
     padding:0 0 0 40px; 
-    height: 4vmin;
+    
 }
 
 .logo{
-    height: 3vmin;
+    height: 30px;
 }
 
 
@@ -100,19 +91,21 @@ header{
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 1.6vmin 4vmin 1.6vmin 2.4vmin;
+    padding: 16px 40px 16px 24px;
     /* flex: 1; */
     /* gap: 40vmin; */
     width: 100%;
+    max-width: 2043px;
     
-    height: 7.6vmin;
+    
 }
 
 .nav-bar-left{
     display: flex;
     flex-direction: row;
     align-items: center;
-    /* flex-grow: 1; */
+    /* gap: 32px; */
+    flex-grow: 1;
     
     
     
@@ -123,9 +116,10 @@ header{
 }*/
 
 .nav-links{
-    padding: 0 1.5vmin;
-    font-size: 2vmin;
-    height: 1.8vmin;
+    padding: 0 12px;
+    font-size: 14px;
+    height: 20px;
+    font-weight: 500;
     
 }
 
@@ -133,7 +127,8 @@ header{
 .gapped{
     display: flex;
     flex-direction: row;
-    gap: 0.8vmin;
+    align-items:center;
+    gap: 8px;
     
     
 
@@ -142,16 +137,16 @@ header{
 .Simple-badge {
 
     color: #8C85FF;
-    font-size: 1.2vmin;
-    padding: 0.4vmin 1.2vmin;
+    font-size: 12px;
+    padding: 4px 10px;
     font-weight: 700;
 }
 
 .nav-bar-right{
     display: flex;
-    flex-direction: row;
+    
     align-items: center;
-    gap: 0.8vmin;
+    gap: 8px;
     
    
 
@@ -161,24 +156,18 @@ header{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0.8vmin 1.6vmin;
+    padding: 8px 16px;
     background-color: transparent;
     border-radius: var(--btn-rad-1);
     border-color: rgb(228, 73, 220);
-    border-width: 0.1vmin;
-    gap: 0.8vmin;
+    border-width: 1px;
+    gap: 8px;
 
 
 }
 
 .Ai-icon{
     background-color: transparent;
-    height: 3vmin;
-    width: 3vmin;
-    size: 2vmin;
-
-
-
 }
 
 .Lang-btn{
@@ -187,22 +176,38 @@ header{
     justify-content: space-between;
     background: white;
     border-radius: var(--btn-rad-1);
-    padding: 0.9vmin 1.8vmin;
-    gap: 0.8vmin;
-    border:0.1vmin solid #0000001a;
-    font-size: 1.6vmin;
+    padding: 7px 15px;
+    gap: 8px;
+    border:1px solid #0000001a;
+    font-size: 16px;
     
 
 
 }
 
 .flag-icon{
-    height: 1.9vmin;
-    width: 1.9vmin;
+    height: 16px;
+    width: 16px;
 }
 
 .login-btn{
-    height: 3.2vmin;
+    width: 24px;
+    height: 24px;
+}
+
+.nav-bar-end{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap: 12px;
+    position:absolute;
+    top: 12px;
+    right: 16px;
+}
+
+.h-icon{
+
+    margin-top: 2px;
 }
 
 .Hos-sub-menu{
@@ -211,14 +216,13 @@ header{
     align-items: center;
     justify-content: space-between;
     font-family: var(--ff-primary);
-    font-size: 2.1vmin;
+    /* font-size: 2.1vmin; */
     font-weight: 600;
-    letter-spacing: 0.1vmin;
+    letter-spacing: 1px;
     color: #ffffff;
     background-color: #7b66ff;
-    height: 7.7vmin;
-    
-    padding: 2vmin 0;
+    height: 65px;
+    padding: 20px 0;
     
     
 
@@ -228,8 +232,14 @@ header{
     display: flex;
     flex-direction: row;
     align-items: center;
-    margin: 0 100vmin;
-    justify-content: space-between;
+    margin-left:auto;
+    margin-right:auto;
+    
+    /* padding-left: 1.5rem;
+    padding-right: 1.5rem; */
+    width: 100%;
+    /* max-width: 1140px; */
+    
     
     
    
@@ -241,11 +251,11 @@ header{
 }
 
 ul {
-    flex: 1;
+    
     display: flex;
-    justify-content: center;
-    flex-direction: row;
-    gap: 4.2vmin;
+
+    
+    
     align-items: center;
     list-style-type: none;
 
@@ -254,16 +264,19 @@ ul {
 li{
     
     white-space: nowrap;
+    margin-right: 42px;
 
     
 }
 
 .bi-search{
-    margin: 0 0 0 34vmin;
+    margin-left: auto;
     /* padding-right: 15%;  */
     
     
-    width: 2.4vmin;
+    
+    width: 24px;
+    height: 24px;
     
 }
 
@@ -273,19 +286,139 @@ li{
     /* height: 300vh; */
 }
 
-@media screen and (max-width:1199px) {
+
+
+
+
+
+@media screen and (width < 1200px) {
     ul{
         display: none;
     }
+    
     .sub-menu-container{
         max-width: 960px;
     }
     
+   
+    
+    
+    
+}
+
+@media screen and (width >= 1200px) {
+
+     .sub-list{
+        display: none;
+    }
+
 }
 
 
 
+@media screen and (width < 1140px) {
+    
+    /* .nav-bar-left{
+        display:none;
+        } */
+        
+        .navigation-bar{
+            display:none;
+            
+        }
+        
+        .Hos-logo{
+            padding: 0 0 0 20px;
+        }
+        
+        .Lang-btn{
+            display:none;
+        }
+        
+        .Ai-btn{
+            padding: 4px 16px;
+        }
+        
+        .login-btn{
+            display:none;
+        }
+        
+        .logo{
+            display:none;
+        }
+        
+        
+        
+    }
 
+     /* @media screen and (width >= 1140px) {} */
+    
+     
+     
+     
+     
+     
+     @media screen and (width >= 576px){
+         .sub-menu-container{
+             max-width: 540px;
+        }
+    }
+    
+    @media screen and (width >= 768px){
+        
+        .Hos-sub-menu{
+            padding: 15px 0;
+        }
+        
+        
+        .Hos-menu-container{
+            min-height: 58px;
+            max-height: 58px;
+        }
+        
+        
+        
+        .sub-menu-container{
+            max-width: 720px;
+        }
+        
+    }
+    
+    @media screen and (width <= 768px) {
+        
+        
+         .Hos-menu-container{
+            min-height: 58px;
+            max-height: 58px;
+        }
+        
+        .Hos-sub-menu{
+            max-height: 54px;
+            min-height: 54px;
+        }
+        
+    }
+    
+    
+    
+    
+    
+    
+    @media screen and (width >= 1140px) {
+       .Hos-mobile-logo{
+        display:none;    
+       }
+       
+       .h-icon{
+           display:none;
+       }
+       
+       .nav-bar-end{
+           display:none;
+       }
 
-
-
+       .sub-menu-container{
+           max-width: 1140px;
+       }
+       
+   }

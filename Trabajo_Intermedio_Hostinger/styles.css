@@ -16,6 +16,8 @@
     box-sizing: border-box;
     font-family:var(--ff-primary);
     /* outline: 1px solid red; */
+    z-index: 10;
+
     
     
     
@@ -44,6 +46,11 @@ html, body{
 
 }
 
+img{
+    vertical-align: middle;
+    
+}
+
 
 header{
     display: flex;
@@ -53,6 +60,7 @@ header{
     position: sticky;
     top: 0;
     background-color: #ffffff;
+    z-index: 20;
 
    
     
@@ -71,25 +79,26 @@ header{
     width: 100%;
     max-width: 2230px;
     justify-content: space-between;
+    min-height: 56px;
+    max-height: 56px;
 
 }
 
 .Hos-logo{
     display: flex;
     align-items: center;
-    padding:0 0 0 40px; 
+    padding:0 0 0 20px; 
     
 }
 
 .logo{
+    display: none;
     height: 30px;
 }
 
 
 .navigation-bar{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    display: none;
     align-items: center;
     padding: 16px 40px 16px 24px;
     /* flex: 1; */
@@ -153,7 +162,7 @@ header{
 }
 
 .Ai-btn{
-    display: flex;
+    display: none;
     align-items: center;
     justify-content: space-between;
     padding: 8px 16px;
@@ -161,8 +170,24 @@ header{
     border-radius: var(--btn-rad-1);
     border-color: rgb(228, 73, 220);
     border-width: 1px;
+    cursor: pointer;
+    
     gap: 8px;
 
+
+}
+
+.Ai-btn-end{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    gap: 8px;
+    background-color: transparent;
+    border-radius: var(--btn-rad-1);
+    border-color: rgb(228, 73, 220);
+    border-width: 1px;
+    padding: 4px 16px;
+    cursor: pointer;
 
 }
 
@@ -171,7 +196,7 @@ header{
 }
 
 .Lang-btn{
-    display: flex;
+    display: none;
     align-items: center;
     justify-content: space-between;
     background: white;
@@ -221,8 +246,9 @@ header{
     letter-spacing: 1px;
     color: #ffffff;
     background-color: #7b66ff;
-    height: 65px;
+    height: 54px;
     padding: 20px 0;
+    position: relative;
     
     
 
@@ -235,10 +261,10 @@ header{
     margin-left:auto;
     margin-right:auto;
     
-    /* padding-left: 1.5rem;
-    padding-right: 1.5rem; */
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
     width: 100%;
-    /* max-width: 1140px; */
+    
     
     
     
@@ -252,10 +278,7 @@ header{
 
 ul {
     
-    display: flex;
-
-    
-    
+    display: none;
     align-items: center;
     list-style-type: none;
 
@@ -280,10 +303,116 @@ li{
     
 }
 
+.hero-background{
+    padding: 50px 0 0 0;
+    width: 100%;
+}
 
+.hero-container{
+    margin-left: auto;
+    margin-right:auto;
+    padding-right: 1rem;
+    padding-left: 1rem; 
+    width: 100%;
+}
 
-.content{
-    /* height: 300vh; */
+.featured-post-flex{
+
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    width: 100% !important;
+
+}
+
+.ft-post-main{
+    width: 100%;
+    flex: none;
+    
+}
+
+.post-img{
+    border-radius: 10px;
+    max-width: 100%;
+    max-height: 360px;
+    width: 100%;
+}
+
+.post-flex-column{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    
+}
+
+.post-text{
+    text-align: center;
+}
+
+.post-title{
+    
+    font-size: 14px;
+    letter-spacing: 2px;
+    line-height: 17px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 800;
+    color: #58585E;
+}
+
+.post-header{
+    font-size: 24px;
+    color: #331C74;
+    font-weight: 700;
+    line-height: 36px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.post-body{
+    color: #797980;
+    padding-top: 10px;
+    font-weight: 400;
+    line-height: 25px;
+    font-size: 14px;
+}
+
+.author-container{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    
+    
+}
+
+.author-icon{
+    height: 56px;
+    width: 56px;
+    margin-top: 20px;
+}
+
+.border-radius-50{
+    border-radius: 50%;
+}
+
+.author-info{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.author-name{
+    font-size: 16px;
+    font-weight: 800;
+    color: #331C74;
+}
+
+.modified-date{
+    color: #58585E;
+    font-size: 17px;
 }
 
 
@@ -291,134 +420,225 @@ li{
 
 
 
-@media screen and (width < 1200px) {
-    ul{
-        display: none;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (width >= 576px){
+    .sub-menu-container{
+        max-width: 540px;
+    }
+
+     .Hos-sub-menu{
+        padding: 15px 0;
+       
+    }
+
+     
+
+     .hero-container{
+        max-width: 540px;
+    }
+
+    .post-text{
+        text-align: left;
+    }
+
+    .post-flex-column{
+        align-items: flex-start;
+    }
+
+    .author-container{
+        flex-direction: row;
+        align-items: start;
+        margin-top: 30px;
+    }
+
+    .author-icon{
+        margin-top: 0;
+    }
+
+    .author-info{
+        align-items: start;
+        margin-top: 0;
+        padding-left: 20px;
+    }
+
+
+}
+
+@media screen and (width >= 768px){
+    
+    .Hos-sub-menu{
+        padding: 15px 0;
+        min-height: 65px;
+        max-height: 65px;
+    }
+    
+        
+    .Hos-menu-container{
+        min-height: 58px;
+        max-height: 58px;
+    }
+    
+    
+    
+    .sub-menu-container{
+        max-width: 720px;
+    }
+
+    .hero-container{
+        max-width: 720px;
+    }
+}
+
+
+
+
+@media screen and (width >= 992px) {
+    
+    .ft-post-main{
+        width: 58.3333%;
+        flex: none;
+        padding-right: 30px;
+    }
+    
+    .hero-container{
+        max-width: 960px;
     }
     
     .sub-menu-container{
         max-width: 960px;
     }
+
+    .post-title{
+        margin-top: 0;
+    }
+
+    .featured-post-flex{
+        flex-direction: row;
+    }
+}
+
+
     
-   
-    
-    
+@media screen and (width >= 1024px) {
+    .Hos-sub-menu{
+        top: 8px;
+        margin-bottom: 75px;
+    }
+
+    .hero-background{
+        padding: 0;
+    }
     
 }
 
-@media screen and (width >= 1200px) {
-
-     .sub-list{
+@media screen and (width >= 1140px) {
+    
+    .Hos-menu-container{
+        min-height: 72px;
+        max-height: 72px;
+    }
+    
+    .Hos-logo{
+        padding: 0 0 0 40px;
+    }
+    
+    .navigation-bar{
+        display: flex;
+        
+    }
+    
+    .Ai-btn{
+        display: flex;
+    }
+    
+    .Ai-btn-end{
         display: none;
     }
-
+    
+    .login-btn{
+        display:flex;
+    }
+    
+    .logo{
+        display:flex;
+    }
+    
+    .Lang-btn{
+        display: flex;
+    }
+    
+    .Hos-mobile-logo{
+        display:none;    
+    }
+    
+    .h-icon{
+        display:none;
+    }
+    
+    .nav-bar-end{
+        display:none;
+    }
+    
+    
+    .hero-container{
+        max-width: 1140px;
+    }
+    
+    
+    
+    
 }
 
 
 
-@media screen and (width < 1140px) {
+
+
+
+@media screen and (width >= 1200px) {
     
-    /* .nav-bar-left{
-        display:none;
-        } */
+    .sub-list{
         
-        .navigation-bar{
-            display:none;
-            
-        }
-        
-        .Hos-logo{
-            padding: 0 0 0 20px;
-        }
-        
-        .Lang-btn{
-            display:none;
-        }
-        
-        .Ai-btn{
-            padding: 4px 16px;
-        }
-        
-        .login-btn{
-            display:none;
-        }
-        
-        .logo{
-            display:none;
-        }
-        
-        
-        
+        display: none;
+    }
+    
+    .hero-container{
+        max-width: 1140px;
+    }
+    
+    ul{
+        display: flex;
+    }
+    
+    .post-body{
+        font-size: 18px;
+    }
+    
+    .Hos-sub-menu{
+        top: 0;
+        margin-bottom: 75px;
     }
 
-     /* @media screen and (width >= 1140px) {} */
-    
-     
-     
-     
-     
-     
-     @media screen and (width >= 576px){
-         .sub-menu-container{
-             max-width: 540px;
-        }
+    .sub-menu-container{
+        max-width: 1140px;
     }
-    
-    @media screen and (width >= 768px){
-        
-        .Hos-sub-menu{
-            padding: 15px 0;
-        }
-        
-        
-        .Hos-menu-container{
-            min-height: 58px;
-            max-height: 58px;
-        }
-        
-        
-        
-        .sub-menu-container{
-            max-width: 720px;
-        }
-        
-    }
-    
-    @media screen and (width <= 768px) {
-        
-        
-         .Hos-menu-container{
-            min-height: 58px;
-            max-height: 58px;
-        }
-        
-        .Hos-sub-menu{
-            max-height: 54px;
-            min-height: 54px;
-        }
-        
-    }
-    
-    
-    
-    
-    
-    
-    @media screen and (width >= 1140px) {
-       .Hos-mobile-logo{
-        display:none;    
-       }
-       
-       .h-icon{
-           display:none;
-       }
-       
-       .nav-bar-end{
-           display:none;
-       }
+}
 
-       .sub-menu-container{
-           max-width: 1140px;
-       }
-       
-   }
+@media screen and (width >= 1440px){
+    .post-title{
+        font-size: 16px;
+    }
+}
